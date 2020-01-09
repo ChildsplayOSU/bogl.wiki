@@ -5,3 +5,5 @@
   * doesn't it teach a bad concept? should we have some built in map functions?
 * if we enforce type signatures, does the type checker not need to infer types? 
   * the user is interacting with their programs through a repl, so we need to infer types there? or do they provide type signatures in the repl as well?
+* What's the correct way to do reading an entire file in like this (the issue I have is with function values that require applying functions not yet in the environment because they are defined further down)? I have call-by-name semantics currently because it made that easier, do we want call-by-value?
+* Are the types Int | Symbol and Symbol | Int equivalent? What about Int | Symbol1 | Symbol2 and Int | Symbol2 | Symbol1?
