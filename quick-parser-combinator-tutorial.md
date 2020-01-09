@@ -26,7 +26,14 @@ parseInt = do
 ```
 In do notation, the arrow (`x <- digit`) means "do this monadic computation, and store its unwrapped output in x".
 ## QUICK DIVERSION ABOUT READING TYPES
-Haskell types can look really gross. ParsecT is a monad transformer, which we don't need to know about at all, but it really messes up the type signature. Most of the functions you can look up that do monad things are labeled with `m` as the arbitrary monad, and `a` is the thing inside the monad's "box" (cf. `return :: a -> m a`). With monads, just read everything but the last type as that m. So if we have a type `Awful Bad Terrible Long Type Really Annoying Int`, `Awful Bad Terrible Long Type Really Annoying` is `m`, and `Int` is `a`, so `return 3` will give us the type `Awful Bad Terrible Long Type Really Annoying Int`. 
+Haskell types can look really gross. ParsecT is a monad transformer, which we don't need to know about at all, but it really messes up the type signature. Most of the functions you can look up that do monad things are labeled with `m` as the arbitrary monad, and `a` is the thing inside the monad's "box" (cf. `return :: a -> m a`). With monads, just read everything but the last type as that m. So if we have a type 
+```
+Awful Bad Terrible Long Type Really Annoying Int
+```
+, `Awful Bad Terrible Long Type Really Annoying` is `m`, and `Int` is `a`, so `return 3` will give us the type 
+```
+Awful Bad Terrible Long Type Really Annoying Int
+```. 
 ## back to parsers
  We can see from the type of digit:
 ```
