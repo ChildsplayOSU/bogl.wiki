@@ -29,14 +29,22 @@ In do notation, the arrow (`x <- digit`) means "do this monadic computation, and
 Haskell types can look really gross. ParsecT is a monad transformer, which we don't need to know about at all, but it really messes up the type signature. Most of the functions you can look up that do monad things are labeled with `m` as the arbitrary monad, and `a` is the thing inside the monad's "box" (cf. `return :: a -> m a`). With monads, just read everything but the last type as that m. So if we have a type `Awful Bad Terrible Long Type Really Annoying Int`, `Awful Bad Terrible Long Type Really Annoying` is `m`, and `Int` is `a`, so `return 3` will give us the type `Awful Bad Terrible Long Type Really Annoying Int`. 
 ## back to parsers
  We can see from the type of digit:
-```digit :: ParsecT s u m Char```
+```
+digit :: ParsecT s u m Char
+```
 That digit is a Char wrapped up in a box. Now look at the type of `many`
-```many :: ParsecT s u m a -> ParsecT s u m [a]```
+```
+many :: ParsecT s u m a -> ParsecT s u m [a]
+```
 `many` takes a thing inside of a parser box, and then gives us back a parser box with a list of that thing.
 so, `many digit` is then:
-```many digit :: ParsecT s u m [Char]```
+```
+many digit :: ParsecT s u m [Char]
+```
 or 
-```ParsecT s u m String -- String == [Char]```
+```
+ParsecT s u m String -- String == [Char]
+```
 so then we can give the result `x` (which we unwrapped with `<-`) to the function `read`, which turns it into an Int for us, and then we put that normal, unboxed up Int into the datatype, and then we `return` that datatype to create the parser.
 continued.
 
