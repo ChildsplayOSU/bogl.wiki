@@ -53,9 +53,9 @@ or
 ```
 ParsecT s u m String -- String == [Char]
 ```
-so then we can give the result `x` (which we unwrapped with `<-`) to the function `read`, which turns it into an Int for us, and then we put that normal, unboxed up Int into the datatype, and then we `return` that datatype to create the parser.
-continued.
-
+so then we can give the result `x` (which we unwrapped with `<-`) to the function `read`, which turns it into an Int for us, and then we put that normal, unboxed up Int into the datatype, and then we `return` that datatype to create the parser, which is of type `ParsecT s u m Int`! (Recall: `return :: a -> m a`, specialized to `Int` gives `return Int -> m Int`
+# Recursion
+But most things aren't as simple as "just a number". In particular, we want to also parse 
 
   
   
