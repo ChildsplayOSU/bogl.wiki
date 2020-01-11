@@ -1,7 +1,7 @@
 * ~How do we handle the `while false` case?~
 * <b>Don't we need to specify row/column for the input function?</b>
     * Ans: If it's one input (Int), only columns.
-* <b>is our Types datatype valid? Can it be simplified in any way without allowing invalid types?</b>
+* ~<b>is our Types datatype valid? Can it be simplified in any way without allowing invalid types?</b>~
 * <b>do we want this syntax? `initialBoard(positions) = Empty`</b>
   * doesn't it teach a bad concept? should we have some built in map functions?
     * Follow up: Are there built-in functions that grab board regions?
