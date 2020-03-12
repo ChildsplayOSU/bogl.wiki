@@ -4,6 +4,7 @@
     * The [frontend/GUI](https://github.com/The-Code-In-Sheep-s-Clothing/Spiel-Front#installation) has a means of installing everything besides Node itself so far.
         * ```npm run setup``` and ```npm run startProduction```
     * inARow needs more work on the backend
+    * We each have Linux/Mac/Windows systems, so we know it works across platforms. We just need to introduce installation packages/scripts for each.
 
 * Can we remove the built in (or predefined) next function? It requires knowing how the user defines their players or possibly updating the syntax again to have Players be a required type like Board and Input. I think we are all hoping to have a final, stable syntax so the second option is undesirable. It is also easy for a user to define next with if expressions. 
 
