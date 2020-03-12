@@ -1,4 +1,5 @@
 * Where we currently are:
+    * We have the frontend working with the backend, but we need to fix some changes with inputs vs commands
     * We are working on a package
     * We also have a means of [installing from scratch](https://github.com/The-Code-In-Sheep-s-Clothing/Spiel-Lang#installation) for Spiel-Lang
     * The [frontend/GUI](https://github.com/The-Code-In-Sheep-s-Clothing/Spiel-Front#installation) has a means of installing everything besides Node itself so far.
